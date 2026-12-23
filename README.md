@@ -1,6 +1,6 @@
 # TukuweFit
 
-TukuweFit is a Django e-commerce web application for gym enthusiasts and gym owners to browse and purchase fitness equipment.
+TukuweFit is an e-commerce web application built using Django for gym enthusiasts and gym owners to browse and purchase fitness equipment.
 
 ## Features
 
